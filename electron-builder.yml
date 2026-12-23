@@ -1,0 +1,9 @@
+# appId는 임시 값이다. 게임 이름이 정해지면 출시 전에 바꾼다.
+appId: com.example.turnbasedgame
+directories:
+  output: dist
+files:
+  - out/**
+  - package.json
+win:
+  target: dir
