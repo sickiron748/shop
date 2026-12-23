@@ -2,7 +2,7 @@
   "name": "turn-based-game",
   "productName": "TurnBasedGame",
   "version": "0.1.0",
-  "description": "2D 턴제 게임",
+  "description": "2D 경영 시뮬레이션 게임",
   "author": "",
   "private": true,
   "type": "module",
